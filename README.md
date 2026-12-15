@@ -1,16 +1,88 @@
-## Hi there 👋
+Hi, I'm Sumit Gupta 👋
 
-<!--
-**sumitgupta-29/sumitgupta-29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Aspiring Data Analyst | BCA Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Data Analytics and enjoy transforming raw data into meaningful insights that support better decision-making.
+
+👨‍💻 About Me
+
+- 🎓 Pursuing Bachelor of Computer Applications (BCA) from IGNOU.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Experienced in Python for Data Analysis.
+- 🗄️ Working with SQL and MySQL databases.
+- 📈 Creating interactive dashboards using Power BI.
+- 📑 Skilled in Microsoft Excel for data analysis.
+
+🛠️ Technical Skills
+
+Programming & Data Analysis
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+Database
+
+- SQL
+- MySQL
+
+Data Visualization
+
+- Power BI
+- DAX
+- Data Modelling
+- Dashboards
+
+Spreadsheets
+
+- Microsoft Excel
+- Pivot Tables
+- VLOOKUP
+- Charts
+
+📂 Featured Projects
+
+1. Customer Behaviour Analysis
+
+- Analysed 50,000+ customer transaction records.
+- Performed data cleaning and exploratory data analysis.
+- Applied RFM analysis for customer segmentation.
+- Created interactive Power BI dashboards.
+
+Tools: Python, SQL, Power BI
+
+2. Sales Trend Analysis
+
+- Analysed 24 months of sales data.
+- Identified sales trends and seasonal patterns.
+- Calculated monthly growth and moving averages.
+- Created a Power BI sales dashboard.
+
+Tools: Python, SQL, Excel, Power BI
+
+🏆 Certifications
+
+Deloitte – Data Analytics Job Simulation
+
+- Issued by: Forage
+- Completed: December 15, 2026
+- Tasks: Data Analysis and Forensic Technology
+
+Data Analysis Course
+
+- DICS, East Punjabi Bagh, New Delhi
+- Topics: Data Wrangling, SQL, Python, Power BI and Business Reporting.
+
+🎯 Career Goal
+
+Looking for opportunities as an Entry-Level Data Analyst where I can apply my analytical and technical skills to solve real-world problems.
+
+🤝 Let's Connect
+
+- GitHub: https://github.com/sumitgupta-29
+
+⭐ Thanks for visiting my profile!
