@@ -24,14 +24,14 @@ I'm passionate about Data Analytics and enjoy transforming raw data into meaning
 
 📁 Featured Projects
 
-1. Deloitte Daikibo Downtime Analysis
+1. Deloitte-Daikibo-Downtime-Analysis
 
 • Built a Tableau dashboard to find the factory and machine type with the most downtime.
 • Classified pay-equality scores into Fair, Unfair and Highly Discriminative using Excel formulas.
 
 Tools: Tableau, Excel
 
-2. Customer Behaviour Analysis
+2. Customer-Behaviour-Analysis
 
 • Analysed 50,000+ customer transaction records.
 • Performed data cleaning and exploratory data analysis.
@@ -40,7 +40,7 @@ Tools: Tableau, Excel
 
 Tools: Python, SQL, Power BI
 
-3. Sales Trend Analysis
+3. Sales-Trend-Analysis
 
 • Analysed 24 months of sales data.
 • Calculated monthly growth and moving averages.
