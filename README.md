@@ -40,7 +40,7 @@ Tools: Tableau, Excel
 
 Tools: Python, SQL, Power BI
 
-3. Sales-Trend-Analysis
+3. [Sales Trend Analysis](https://github.com/sumitgupta-29/Sales-Trend-Analysis ).
 
 • Analysed 24 months of sales data.
 • Calculated monthly growth and moving averages.
