@@ -24,7 +24,7 @@ I'm passionate about Data Analytics and enjoy transforming raw data into meaning
 
 📁 Featured Projects
 
-1. Deloitte-Daikibo-Downtime-Analysis
+1. [Deloitte Daikibo Downtime Analysis](https://github.com/sumitgupta-29/Deloitte-Daikibo-Downtime-Analysis).
 
 • Built a Tableau dashboard to find the factory and machine type with the most downtime.
 • Classified pay-equality scores into Fair, Unfair and Highly Discriminative using Excel formulas.
