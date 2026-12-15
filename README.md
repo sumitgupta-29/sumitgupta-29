@@ -31,7 +31,7 @@ I'm passionate about Data Analytics and enjoy transforming raw data into meaning
 
 Tools: Tableau, Excel
 
-2. Customer-Behaviour-Analysis
+2. [Customer Behaviour Analysis](https://github.com/sumitgupta-29/Customer-Behaviour-Analysis  ).
 
 • Analysed 50,000+ customer transaction records.
 • Performed data cleaning and exploratory data analysis.
